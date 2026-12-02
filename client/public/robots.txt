@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin
 Disallow: /employee
 
-Sitemap: https://YOUR-SITE.vercel.app/sitemap.xml
+Sitemap: https://motobond-inventory.vercel.app//sitemap.xml
